@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    ```
+    <h1> Number Guessing Game</h1>
+
+    <!-- HOME PAGE -->
+    <div id="home">
+
+        <button onclick="showRules()"> Show Rules</button>
+
+        <div id="rulesBox"></div>
+
+        <div class="startBox">
+            <input type="text" id="name" placeholder="Enter your name">
+            <button onclick="startGame()"> Start Game</button>
+        </div>
+
+        <button onclick="loadLeaderboard()"> Leaderboard</button>
+
+        <table id="leaderboard" style="display:none;">
+            <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Name</th>
+                <th>Score</th>
+            </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+        </table>
+
+    </div>
+
+
+    <!-- GAME PAGE -->
+    <div id="gamePage" style="display:none">
+
+        <h2>Guess the Number</h2>
+
+        <input type="number" id="guessInput" placeholder="Enter number">
+
+        <button onclick="guessNumber()">Guess</button>
+
+        <p id="resultText">Start guessing...</p>
+
+        <button onclick="goHome()">⬅ Back</button>
+
+    </div>
+    ```
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
